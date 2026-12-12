@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>路由</h1>
+  <div class="demo-box">
+    <div class="card">
+      <div>paramMap: {{ paramMap() | json}}</div>
+      <div>queryParamMap: {{ queryParamMap() | json }}</div>
+    </div>
+    <div class="card">
+
+
+      <button class="primary margin5" (click)="goId()">跳转到 /demo12/22</button>
+      <br>
+      <button class="primary margin5" (click)="goQuery()">query 参数</button>
+      <br>
+      <button class="primary margin5" (click)="callback()">返回上一级</button>
+      <br>
+      <button class="primary margin5" (click)="callbackRoot()">返回更目录</button>
+    </div>
+  </div>
+</body>
+</html>

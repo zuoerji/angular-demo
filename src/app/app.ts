@@ -26,6 +26,7 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
             <a routerLink="/demo10/" routerLinkActive="active">生命周期</a>
             <div class="group-title">第 2 章 </div>
             <a routerLink="/demo11/" routerLinkActive="active">依赖注入</a>
+            <a routerLink="/demo12/" routerLinkActive="active">路由</a>
         </div>
       </nav>
       <main class="main">

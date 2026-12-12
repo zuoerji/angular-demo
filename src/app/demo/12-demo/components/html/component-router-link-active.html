@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>路由</h1>
+  <div class="demo-box">
+    <a routerLink="/demo12" routerLinkActive="active">demo12</a> <br>
+     <!-- [routerLinkActiveOptions]="{ exact: true }" -->
+    <a 
+      [routerLink]="routerLinks"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >demo12/34</a> <br>
+    <a 
+      routerLink="/demo12"
+      routerLinkActive="active"
+      [routerLinkActiveOptions]="{ exact: true }"
+    >demo12</a> <br>
+    <hr />
+    <a routerLink="/demo12" routerLinkActive #rla1="routerLinkActive">
+      关于: {{ rla1.isActive ? "当前页": "" }}
+    </a>
+  </div>
+</body>
+</html>

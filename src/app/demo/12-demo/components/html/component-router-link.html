@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>路由</h1>
+  <div class="demo-box">
+    <a routerLink="/demo10">demo10</a> <br>
+    <a routerLink="setting">相对路径</a> <br>
+    <a [routerLink]="routerLinks">demo03</a>
+  </div>
+  <div class="demo-box">
+    <div>子路由</div>
+    <router-outlet />
+  </div>
+</body>
+</html>

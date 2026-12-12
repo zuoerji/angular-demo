@@ -50,7 +50,7 @@ class CustomItem {
 
 @Component({
   selector: 'component-comm',
-  imports: [CustomBox, CustomItem],
+  imports: [CustomBox],
   templateUrl: './html/component-comm.html'
 })
 export class ComponentComm {}
