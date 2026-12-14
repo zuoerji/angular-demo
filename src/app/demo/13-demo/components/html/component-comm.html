@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>HTTP</h1>
+  <div class="demo-box">
+    <div> 请求结果</div>
+    <div> error: {{ userRes.error() | json }}  </div>
+    <div> isLoading: {{ userRes.isLoading() | json }} </div>
+    <div> hasValue: {{ userRes.hasValue() | json }} </div>
+    <div> value: {{ userRes.value() | json }}</div>
+    <button class="primary margin5" (click)="setUserId(12)">id 改成 12 </button>
+    <button class="primary margin5" (click)="setUserId(0)">id 改成 0 </button>
+    <button class="primary margin5" (click)="setUserId(99)">id 改成 99</button>
+  </div>
+</body>
+</html>

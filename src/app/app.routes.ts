@@ -91,6 +91,10 @@ export const routes: Routes = [
     title: '路由守卫',
     canActivate: [loginGuard],
     loadComponent: () => import('./demo/12-demo/protected-page').then((m) => m.ProtectedPage)
-  }
-
+  },
+  {
+    path: 'demo13',
+    title: 'HTTP',
+    loadComponent: () => import('./demo/13-demo/13-demo').then((m) => m.Demo13),
+  },
 ];
