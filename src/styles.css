@@ -576,10 +576,13 @@ ul {
   padding: 10px;
 }
 
+.from-row {
+  padding-bottom: 20px;
+}
+
 .form-row-item {
   color: red;
   display: flex;
-  flex-direction: column;
   position: relative;
 }
 .form-row-item .error-message {

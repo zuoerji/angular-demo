@@ -90,6 +90,21 @@ app.get("/api/auth/:id", (req: express.Request<{ id: string }>, res: express.Res
   })
 });
 
+// 验证名字是否合格
+app.get("/api/check-username",(req: express.Request<{name: string}>, res: express.Response) => {
+  const name = req.query['name'];
+  const data = {
+    available: name === '张三' ? false : true
+  }
+  setTimeout(()=>{
+    res.json({
+      data,
+      message: "成功",
+      success: true
+    });
+  },3000)
+})
+
 // 3. 监听端口
 app.listen(8080, () => {
   console.log('Server started on port 8080')

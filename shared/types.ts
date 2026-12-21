@@ -16,3 +16,7 @@ export interface ResultData {
   version: string;
   name: string;
 }
+
+export interface CheckName {
+  available: boolean
+}

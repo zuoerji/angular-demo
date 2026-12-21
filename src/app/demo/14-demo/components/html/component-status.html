@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>表单</h1>
+  <div class="card">
+    <div class="from-row">
+      <label for="">用户名</label>
+      <input class="from-input" [formField]="f.name" />
+      
+    </div>
+  </div>
+  <div class="card">
+    <h3>整个表单状态</h3>
+    <p> f().valid(): {{ f().valid() }} </p>
+    <p> f().invalid(): {{ f().invalid() }} </p>
+    <h3> 表单单元状态 </h3>
+    <p> f.name().value() : {{ f.name().value() }} </p>
+    <p> f.name().pending(): {{ f.name().pending() }} </p>
+    <p> f.name().errors(): {{ f.name().errors() | json }} </p>
+    <p> f.name().touched(): {{ f.name().touched() }} </p>
+    <p> f.name().dirty(): {{ f.name().dirty() }} </p>
+  </div>
+</body>
+</html>

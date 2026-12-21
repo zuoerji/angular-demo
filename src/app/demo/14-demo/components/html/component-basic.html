@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>表单</h1>
+  <div class="card">
+    <div class="from-row">
+      <label for="">用户名</label>
+      <input class="from-input" [formField]="f.name" />
+      <button (click)="changeName()"> 改变 name </button>
+      <button (click)="modelChangeName()">model 改变 name</button>
+    </div>
+  </div>
+  <div class="card">
+    <p> model().name: {{ model().name }} </p>
+    <p> f.name().value() : {{ f.name().value() }} </p>
+    <p> f().value().name: {{ f().value().name }} </p>
+  </div>
+</body>
+</html>

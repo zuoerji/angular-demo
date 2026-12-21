@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>表单</h1>
+  <div class="card">
+    <div class="form-row">
+      <label>用户名</label>
+      <div class="form-row-item">
+        <input class="form-input" type="text" placeholder="输入用户名" [formField]="f.username" />
+        @if(f.username().invalid()) {
+          <span class="error-message"> {{ f.username().valid() }} - {{ f.username().errors()[0].message }}</span>
+        }
+        <span class="note">required + minLength</span>
+      </div>
+    </div>
+    <div class="form-row">
+      <label>邮箱</label>
+      <div class="form-row-item">
+        <input class="form-input" type="text" placeholder="输入用户名" [formField]="f.email" />
+        @if(f.email().invalid()) {
+          <span class="error-message"> {{ f.email().valid() }} - {{ f.email().errors()[0].message }}</span>
+        }
+        <span class="note">email</span>
+      </div>
+    </div>
+    <div class="form-row">
+      <label>备注</label>
+      <div class="form-row-item">
+        <input class="form-input" type="text" placeholder="输入备注" [formField]="f.note" />
+        @if(f.note().invalid()) {
+          <span class="error-message"> {{ f.note().valid() }} - {{ f.note().errors()[0].message }}</span>
+        }
+        <span class="note">自定义: 不允许出现 [广告]</span>
+      </div>
+    </div>
+    <div class="form-row">
+      整体报错信息: {{ f().errorSummary() | json }}
+    </div>
+    <div class="form-row">
+      提交的结果: {{ submitResult() }}
+    </div>
+    <div class="form-row">
+      <button (click)="goSubmit()">提交 submit</button>
+    </div>
+  </div>
+
+</body>
+</html>
