@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>横切 API</h1>
+  <div class="card">
+    <div>count: {{ count() }}</div>
+    <button (click)="throwHandler()">事件处理报错</button>
+    <button (click)="reportHandler()">手动调用</button>
+    <button (click)="add()">count + 1</button>
+  </div>
+  <div class="card">
+    <div>日志:</div>
+    @for (item of log(); track item.at) {
+      <p> {{ item | json }} </p>
+    }
+  </div>
+</body>
+</html>

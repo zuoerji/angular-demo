@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>横切 API</h1>
+  <div class="card">
+    <button (click)="addCard()">加卡片</button>
+    <button (click)="reduceCard()">减卡片</button>
+  </div>
+  <div class="card">
+    @for (item of cards(); track item.id) {
+      <p
+        class="cards-item"
+        animate.enter="cards-item-enter"
+        animate.leave="cards-item-leave"
+        >
+        {{ item.label }}
+      </p>
+    }
+  </div>
+</body>
+</html>
