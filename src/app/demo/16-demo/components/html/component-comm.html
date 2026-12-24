@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>组件封装</h1>
+  <div class="demo-box">
+    <div class="card">
+      <button (click)="primary.set('#c62828')">修改成红色</button>
+      <button (click)="primary.set('#005cbb')">修改成默蓝</button>
+    </div>
+    <div class="card">
+      <button matButton="filled">全局按钮</button>
+    </div>
+    <div class="card">
+      <div #scope>
+        <button matButton="filled">直接写的按钮</button>
+        <br>
+        <z-button appearance="filled">封装的按钮</z-button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

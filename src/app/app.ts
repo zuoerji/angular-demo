@@ -30,6 +30,8 @@ import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
             <a routerLink="/demo13/" routerLinkActive="active">HTTP</a>
             <a routerLink="/demo14/" routerLinkActive="active">表单</a>
             <a routerLink="/demo15/" routerLinkActive="active">横切API</a>
+            <div class="group-title">第 3 章 </div>
+            <a routerLink="/demo16/" routerLinkActive="active">组件封装</a>
         </div>
       </nav>
       <main class="main">

@@ -107,4 +107,9 @@ export const routes: Routes = [
     title: '横切 API',
     loadComponent: () => import('./demo/15-demo/15-demo').then((m) => m.Demo15),
   },
+  {
+    path: 'demo16',
+    title: '组件封装',
+    loadComponent: () => import('./demo/16-demo/16-demo').then((m) => m.Demo16),
+  },
 ];

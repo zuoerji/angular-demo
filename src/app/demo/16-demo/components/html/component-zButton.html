@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>组件封装</h1>
+  <div class="demo-box">
+   <div class="card">
+    <naive-button dataTest="naive-button" disabled matButton="outlined">浅包装按钮</naive-button>
+    <br>
+    <z-button 
+      appearance="text"
+      [disabled]="disabled()"
+      [loading]="loading()"
+      (pressed)="onClick()"
+      dataTest="deep-button"
+      >
+      透传按钮
+    </z-button>
+   </div>
+  </div>
+</body>
+</html>

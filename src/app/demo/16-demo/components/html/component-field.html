@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>组件封装</h1>
+  <div class="demo-box">
+    <div class="card">
+        <z-field [value]="text()" (valueChange)="text.set($event)" label="关键字">
+          <z-field-action>子组件1</z-field-action>
+          <z-field-action>子组件2</z-field-action>
+        </z-field>
+        <div> {{ text() }}</div>
+    </div>
+  </div>
+</body>
+</html>

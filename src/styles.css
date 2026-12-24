@@ -197,7 +197,7 @@ button {
   padding: 6px 13px;
   border-radius: 6px;
   border: 1px solid var(--border);
-  background: #fff;
+  /* background: #fff; */
   color: var(--text);
   cursor: pointer;
 }
